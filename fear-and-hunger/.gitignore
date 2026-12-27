@@ -1,0 +1,71 @@
+# Nothing in this folder is published unless it is listed here.
+/*
+!/.gitignore
+!/README.md
+!/FH_ExplorePlus.js
+!/Install-FHExplore.ps1
+!/blog/
+!/testbench/
+!/screenshots/
+
+# The game's own files, saved by the install script. Never published.
+backup/
+blog-backup-*/
+
+# Posts: only the ones listed. A new post needs a line here.
+blog/*
+!blog/00-start-here.md
+!blog/01-god-mode.md
+!blog/02-coin-flips.md
+!blog/03-walking-through-walls.md
+!blog/04-always-hit.md
+!blog/05-testing-outside-the-game.md
+!blog/06-starting-choices.md
+!blog/07-strongest-character.md
+!blog/08-the-locked-mode.md
+!blog/09-how-bad-is-it.md
+!blog/10-fearless-and-sated.md
+!blog/11-drawing-the-map.md
+
+# Test scripts: only the ones listed. A new script needs a line here.
+# Anything a script writes out, and any copy of a game file, stays unpublished.
+testbench/*
+!testbench/ailments.js
+!testbench/attack.js
+!testbench/battle-check.js
+!testbench/compare.js
+!testbench/game.js
+!testbench/godmode-check.js
+!testbench/inspector-check.js
+!testbench/intro-check.js
+!testbench/light-check.js
+!testbench/locks-check.js
+!testbench/map-check.js
+!testbench/map-text.js
+!testbench/mode-menu.js
+!testbench/noclip-check.js
+!testbench/read-intro.js
+
+# Screenshots: only the ones a post uses are published.
+# When a post uses a new picture, add a line for it here.
+screenshots/*
+!screenshots/character_selection_name.png
+!screenshots/difficulty_selection.png
+!screenshots/intro_choices.png
+!screenshots/heads_or_tails.png
+!screenshots/noclip_in_wall.png
+!screenshots/locked_door.png
+!screenshots/first_fight_butcher_blurred.png
+!screenshots/lost_arm_blurred.png
+!screenshots/status_hunger_body_mind.png
+!screenshots/rusty_nail.png
+!screenshots/lost_arm_status.png
+!screenshots/rusy_bonesaw.png
+!screenshots/Schoolgirl.png
+!screenshots/mode_unlocked.png
+!screenshots/Dungeon_nights_start.png
+!screenshots/inspector_new.png
+!screenshots/image1.png
+!screenshots/darkness.png
+!screenshots/fearless.png
+!screenshots/map_view.png

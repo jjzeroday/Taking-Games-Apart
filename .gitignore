@@ -1,0 +1,30 @@
+# Nothing in this folder is published unless it is listed here.
+# To publish another game's folder, first give that folder its own .gitignore
+# that lists what is published, the way fear-and-hunger/.gitignore does. Then
+# add one line for the folder below. The line alone would publish everything
+# in the folder.
+/*
+!/README.md
+!/LICENSE
+!/fear-and-hunger/
+
+# Hidden files and folders stay on this machine.
+.*
+!.gitignore
+
+# Never published, wherever they are: copies of a game's own files.
+backup/
+blog-backup-*/
+*.rpgmvp
+*.rpgmvo
+*.rpgmvm
+*.rpgsave
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+
+# Clutter
+node_modules/
+Thumbs.db
