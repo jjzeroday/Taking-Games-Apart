@@ -6,7 +6,7 @@ For each game there is a small cheat plugin for exploring, a set of scripts that
 
 ## Games
 
-- [Fear & Hunger](fear-and-hunger/README.md): twelve posts. Start with [the overview](fear-and-hunger/blog/00-start-here.md).
+- [Fear & Hunger](fear-and-hunger/README.md): thirteen posts. Start with [the overview](fear-and-hunger/blog/00-start-here.md).
 
 ## House rules
 

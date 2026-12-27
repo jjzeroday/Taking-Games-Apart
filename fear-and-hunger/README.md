@@ -1,6 +1,6 @@
 # Taking Fear & Hunger apart
 
-A cheat plugin, a test bench and twelve posts about [Fear & Hunger](https://store.steampowered.com/app/1002300/Fear__Hunger/), an offline single-player horror game by Miro Haverinen.
+A cheat plugin, a test bench and thirteen posts about [Fear & Hunger](https://store.steampowered.com/app/1002300/Fear__Hunger/), an offline single-player horror game by Miro Haverinen.
 
 The game is for adults. The screenshots here show horror and blood, and nudity is blurred.
 

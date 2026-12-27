@@ -1,8 +1,8 @@
 # Taking Fear & Hunger apart: start here
 
-Fear & Hunger is a hard game that explains almost nothing. I wanted to explore it anyway. So we wrote a plugin that cheats, and then kept reading the game's files to answer the questions it won't. That became twelve posts.
+Fear & Hunger is a hard game that explains almost nothing. I wanted to explore it anyway. So we wrote a plugin that cheats, and then kept reading the game's files to answer the questions it won't. That became thirteen posts.
 
-This page is the short tour: fourteen screenshots from my own runs, each with the post behind it.
+This page is the short tour: fifteen screenshots from my own runs, each with the post behind it.
 
 ## A character
 
@@ -86,9 +86,16 @@ A level is a grid of tiles and a list of events, and the game holds both in memo
 
 I typed `\v[121]` as my name, and after a fight the game printed a 2 where the name goes. No plugin does that. A second name, six letters long, stops the game with an error. [Post 12](12-can-a-name-break-it.md) follows a typed name through the game's code, to see how much a player can break with the keyboard alone.
 
+## A save
+
+![A message box at the bottom of a black screen reads "Code in the save file made this line. 6 x 7 = 42"](../screenshots/save_code.png)
+
+A save file holds more than my place and my items. It holds the steps of whatever event was running, and the game carries on from them. We added one step to a copy of my own save, and the game ran it. [Post 13](13-can-a-save-run-code.md) explains why, and has a script that checks a save before you load it.
+
 ## Where to start
 
 - For the cheats: posts 1 to 4, in order, then posts 10 and 11. Post 1 has the setup, and what to back up first.
 - To test things without playing: post 5.
 - For answers about the game: posts 6 to 9. Their scripts run on the setup from post 5.
 - To see what the keyboard alone can do: post 12.
+- Before you load a save from someone else: post 13.

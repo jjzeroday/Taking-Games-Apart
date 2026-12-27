@@ -27,6 +27,7 @@ blog/*
 !blog/10-fearless-and-sated.md
 !blog/11-drawing-the-map.md
 !blog/12-can-a-name-break-it.md
+!blog/13-can-a-save-run-code.md
 
 # Test scripts: only the ones listed. A new script needs a line here.
 # Anything a script writes out, and any copy of a game file, stays unpublished.
@@ -47,6 +48,7 @@ testbench/*
 !testbench/name-code.js
 !testbench/noclip-check.js
 !testbench/read-intro.js
+!testbench/save-check.js
 
 # Screenshots: only the ones a post uses are published.
 # When a post uses a new picture, add a line for it here.
@@ -73,3 +75,5 @@ screenshots/*
 !screenshots/map_view.png
 !screenshots/2_was_victorious.png
 !screenshots/name_error.png
+!screenshots/save_line.png
+!screenshots/save_code.png
