@@ -26,6 +26,7 @@ blog/*
 !blog/09-how-bad-is-it.md
 !blog/10-fearless-and-sated.md
 !blog/11-drawing-the-map.md
+!blog/12-can-a-name-break-it.md
 
 # Test scripts: only the ones listed. A new script needs a line here.
 # Anything a script writes out, and any copy of a game file, stays unpublished.
@@ -43,6 +44,7 @@ testbench/*
 !testbench/map-check.js
 !testbench/map-text.js
 !testbench/mode-menu.js
+!testbench/name-code.js
 !testbench/noclip-check.js
 !testbench/read-intro.js
 
@@ -69,3 +71,5 @@ screenshots/*
 !screenshots/darkness.png
 !screenshots/fearless.png
 !screenshots/map_view.png
+!screenshots/2_was_victorious.png
+!screenshots/name_error.png

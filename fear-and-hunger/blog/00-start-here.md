@@ -1,8 +1,8 @@
 # Taking Fear & Hunger apart: start here
 
-Fear & Hunger is a hard game that explains almost nothing. I wanted to explore it anyway. So we wrote a plugin that cheats, and then kept reading the game's files to answer the questions it won't. That became eleven posts.
+Fear & Hunger is a hard game that explains almost nothing. I wanted to explore it anyway. So we wrote a plugin that cheats, and then kept reading the game's files to answer the questions it won't. That became twelve posts.
 
-This page is the short tour: thirteen screenshots from my own runs, each with the post behind it.
+This page is the short tour: fourteen screenshots from my own runs, each with the post behind it.
 
 ## A character
 
@@ -80,8 +80,15 @@ The dark is one black sheet laid over a lit room, and F11 takes it away. [Post 1
 
 A level is a grid of tiles and a list of events, and the game holds both in memory while I stand on it. Tab draws them: the floor, the ways out, the fights and the finds. [Post 11](11-drawing-the-map.md) builds the map, and explains why the first try was missing a door.
 
+## A name
+
+![After a won fight, the message box reads "2 was victorious!"](../screenshots/2_was_victorious.png)
+
+I typed `\v[121]` as my name, and after a fight the game printed a 2 where the name goes. No plugin does that. A second name, six letters long, stops the game with an error. [Post 12](12-can-a-name-break-it.md) follows a typed name through the game's code, to see how much a player can break with the keyboard alone.
+
 ## Where to start
 
 - For the cheats: posts 1 to 4, in order, then posts 10 and 11. Post 1 has the setup, and what to back up first.
 - To test things without playing: post 5.
 - For answers about the game: posts 6 to 9. Their scripts run on the setup from post 5.
+- To see what the keyboard alone can do: post 12.
