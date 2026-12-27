@@ -16,7 +16,7 @@ The FHX tab in the corner is our plugin. It was installed, but it plays no part 
 
 Post 12 kept to the keyboard. Here the attacker is whoever made a file the player was handed.
 
-Everything was done on my own copy, with my own saves, and the proof is a line of text. The engine's maker already knows, and the advisory is public. So this post shows why the hole is there and how to check a save for it. It does not show how to build one.
+Everything was done on my own copy, with my own saves. The proof is a line of text and, once, a calculator. The engine's maker already knows, and the advisory is public. So this post shows why the hole is there and how to check a save for it. It does not show how to build one.
 
 ## What a save is
 
@@ -127,7 +127,11 @@ Post 12 sorted findings by how far they reach, and put code that reaches the PC 
 - The advisory: https://jvn.jp/en/jp/JVN69681784/
 - The maker's notice: https://rpgmakerofficial.com/en/news/4188/
 
-This post stops at the message box.
+So I tried one more copy, on my own PC. Its step asked Windows to open the calculator:
+
+![The game's message box reads "The save file asked Windows to open the calculator." and the Windows calculator is open beside it](../screenshots/save_calc.png)
+
+It opened. A save file started a program on my PC, which is what the advisory says can happen. The calculator is harmless, and it is as far as we went. How that step is written is the one thing this post leaves out.
 
 ## Reading a save without loading it
 
@@ -255,13 +259,13 @@ It names the event, counts one step too many, and prints the step the game doesn
 
 ## Checking it
 
-The copy and my save differ by that one step. We took the step back out of the copy and compared. What was left was my save, to the letter.
+Each copy differs from my save by its one step. We took the step back out and compared. What was left was my save, to the letter.
 
-Before I loaded either copy, the test bench from post 5 did. It loaded the file the way the game does and ran a few frames. My own save moved the player to map 74. Each copy showed its box first, then did the same.
+Before I loaded any copy, the test bench from post 5 did. It loaded the file the way the game does and ran a few frames. My own save moved the player to map 74. Each copy showed its box first, then did the same. For the calculator copy, the bench only wrote the request down and started nothing.
 
-Both pictures are from the real game.
+All three pictures are from the real game.
 
-The checker passed six of my saves and flagged the seventh, which is the copy. Then we broke copies of a save on purpose, six ways: a plugin command, two steps swapped, a script step in an event inside an event, a script in a route, a setting that isn't a number, and an object of a made-up kind. It flagged all six. A setting that is a number went through, as it should.
+The checker passed six of my saves and flagged the seventh, which is one of the copies. Then we broke copies of a save on purpose, six ways: a plugin command, two steps swapped, a script step in an event inside an event, a script in a route, a setting that isn't a number, and an object of a made-up kind. It flagged all six. A setting that is a number went through, as it should.
 
 ## What it can't tell you
 
